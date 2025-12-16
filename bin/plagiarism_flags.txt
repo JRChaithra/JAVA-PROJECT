@@ -1,0 +1,11 @@
+Plagiarism suspected: File0 vs File1 = 100.00%
+Plagiarism suspected: File0 vs File2 = 100.00%
+Plagiarism suspected: File1 vs File2 = 100.00%
+Plagiarism suspected: File0 vs File1 = 100.00%
+Plagiarism suspected: File2 vs File3 = 100.00%
+Plagiarism suspected: File2 vs File4 = 100.00%
+Plagiarism suspected: File3 vs File4 = 100.00%
+Plagiarism suspected: File0 vs File1 = 97.73%
+Plagiarism suspected: File2 vs File3 = 100.00%
+Plagiarism suspected: File2 vs File4 = 100.00%
+Plagiarism suspected: File3 vs File4 = 100.00%

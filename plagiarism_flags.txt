@@ -1,0 +1,3 @@
+Plagiarism suspected: File0 vs File1 = 100.00%
+Plagiarism suspected: File0 vs File2 = 100.00%
+Plagiarism suspected: File1 vs File2 = 100.00%
